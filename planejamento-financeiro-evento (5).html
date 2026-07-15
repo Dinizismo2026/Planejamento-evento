@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<!-- saved from url=(0038)https://app.clickup-embedded-html.com/ -->
+<html lang="en-US" dir="ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!--<base href="/">--><base href="."><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><link rel="icon" type="image/png" href="https://app-cdn.clickup.com/assets/favicons/favicon-16x16.png" sizes="16x16"><link rel="icon" type="image/png" href="https://app-cdn.clickup.com/assets/favicons/favicon-32x32.png" sizes="32x32"><link rel="stylesheet" href="./styles-ZE3HU6WY.css" crossorigin="anonymous"><style>.cu-embedded-html__container[_ngcontent-ng-c3645015692]{display:flow-root;width:100%}</style></head><body data-git-sha="5fb249cd6cafef1a53a60c70fd8e879854a739b9" data-build-version="4.14.3" data-build-time="2026-07-08T21:10:07.517Z" class="artifact-editable"><cu-root ng-version="21.2.17" _nghost-ng-c3645015692=""><div _ngcontent-ng-c3645015692="" class="cu-embedded-html__container">
+
+
+<!-- skill:chrome -->
+<style>
+/* Credit line — bottom-right */
+.design-ui-credit {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  font: 11px/1 system-ui, sans-serif;
+  color: rgba(128,128,128,0.5);
+  pointer-events: none;
+  z-index: 2147483647;
+  transition: opacity 0.4s ease;
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+/* Hide chrome on touch devices */
+@media (hover: none) {
+  .design-ui-credit { display: none; }
+}
+
+/* Print fixes */
+@media print {
+  * {
+    transition: none !important;
+    animation: none !important;
+    box-shadow: none !important;
+  }
+  body {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .design-ui-credit { display: none !important; }
+}
+
+</style>
+<script data-activated="true">
+(function () {
+    // Design-ui pages are single compositions, so the whole body is editable.
+    function markEditable() {
+        document.body.classList.add('artifact-editable');
+    }
+
+    // Credit badge with idle-fade. Hover devices only.
+    function initChromeUI() {
+        if (!matchMedia('(hover: hover)').matches) return;
+
+        var credit = document.createElement('div');
+        credit.className = 'design-ui-credit';
+        credit.setAttribute('aria-hidden', 'true');
+        credit.innerHTML = '\u{1F49C} by ClickUp Brain';
+        document.body.appendChild(credit);
+
+        var timer = null;
+        var fade = function (out) { credit.style.opacity = out ? '0' : ''; };
+        fade(true);
+        var show = function () {
+            fade(false);
+            clearTimeout(timer);
+            timer = setTimeout(function () { fade(true); }, 3000);
+        };
+        document.addEventListener('mousemove', show);
+        show();
+    }
+
+    function init() {
+        markEditable();
+        initChromeUI();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+})();
+
+</script>
+<!-- /skill:chrome -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planejamento Financeiro de Evento - Escritório de Advocacia</title>
+<link href="./css2" rel="stylesheet">
+<style>
+  :root {
+    --bg: oklch(98% 0.005 250);
+    --surface: oklch(100% 0.003 250);
+    --surface-alt: oklch(96% 0.008 250);
+    --border: oklch(88% 0.01 250);
+    --border-light: oklch(92% 0.008 250);
+    --text-primary: oklch(18% 0.012 250);
+    --text-secondary: oklch(45% 0.01 250);
+    --text-muted: oklch(60% 0.008 250);
+    --accent: oklch(45% 0.18 265);
+    --accent-light: oklch(92% 0.04 265);
+    --accent-surface: oklch(96% 0.02 265);
+    --success: oklch(50% 0.15 155);
+    --success-light: oklch(92% 0.04 155);
+    --warning: oklch(55% 0.15 75);
+    --warning-light: oklch(93% 0.04 75);
+    --error: oklch(50% 0.15 25);
+    --error-light: oklch(93% 0.04 25);
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.5;
+    font-size: 14px;
+    padding: 32px 24px;
+    font-optical-sizing: auto;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  header {
+    margin-bottom: 40px;
+  }
+
+  header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+  }
+
+  header p {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    max-width: 55ch;
+  }
+
+  .section {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    margin-bottom: 24px;
+    overflow: hidden;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .section-header h2 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .section-header .badge {
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: var(--accent-light);
+    color: var(--accent);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  thead th {
+    text-align: left;
+    padding: 12px 16px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    background: var(--surface-alt);
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  thead th:last-child,
+  tbody td:last-child {
+    text-align: right;
+  }
+
+  thead th:nth-child(3),
+  tbody td:nth-child(3) {
+    text-align: center;
+  }
+
+  tbody td {
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--border-light);
+    font-size: 0.85rem;
+  }
+
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  tbody tr:hover {
+    background: oklch(97% 0.005 250);
+  }
+
+  .category-label {
+    font-weight: 500;
+    color: var(--text-primary);
+  }
+
+  .category-desc {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .currency {
+    font-weight: 500;
+    color: var(--text-primary);
+  }
+
+  .total-row td {
+    font-weight: 600;
+    background: var(--accent-surface);
+    border-top: 2px solid var(--accent);
+    color: var(--accent);
+    padding: 14px 16px;
+  }
+
+  .subtotal-row td {
+    font-weight: 500;
+    background: var(--surface-alt);
+    color: var(--text-secondary);
+  }
+
+  input[type="number"], input[type="text"] {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+    background: var(--surface);
+    color: var(--text-primary);
+    transition: border-color 200ms var(--ease-out);
+  }
+
+  input[type="number"]:focus, input[type="text"]:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px oklch(45% 0.18 265 / 0.1);
+  }
+
+  input[type="number"] {
+    text-align: right;
+    max-width: 130px;
+  }
+
+  .qty-input {
+    text-align: center !important;
+    max-width: 70px;
+    margin: 0 auto;
+  }
+
+  .indicators-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .indicator-card {
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    background: var(--surface);
+  }
+
+  .indicator-card.highlight {
+    border-color: var(--accent);
+    background: var(--accent-surface);
+  }
+
+  .indicator-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .indicator-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+
+  .indicator-card.highlight .indicator-value {
+    color: var(--accent);
+  }
+
+  .indicator-formula {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  .indicator-status {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 500;
+    padding: 3px 8px;
+    border-radius: 12px;
+    margin-top: 8px;
+  }
+
+  .status-positive {
+    background: var(--success-light);
+    color: var(--success);
+  }
+
+  .status-warning {
+    background: var(--warning-light);
+    color: var(--warning);
+  }
+
+  .status-negative {
+    background: var(--error-light);
+    color: var(--error);
+  }
+
+  .revenue-section {
+    padding: 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .revenue-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .revenue-field label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+  }
+
+  .note {
+    padding: 16px 24px;
+    background: var(--surface-alt);
+    border-top: 1px solid var(--border-light);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    justify-content: flex-end;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 200ms var(--ease-out);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-primary);
+  }
+
+  .btn:hover {
+    background: var(--surface-alt);
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: oklch(98% 0.005 250);
+    border-color: var(--accent);
+  }
+
+  .btn-primary:hover {
+    background: oklch(40% 0.18 265);
+  }
+
+  @media (max-width: 768px) {
+    body { padding: 16px; }
+    header h1 { font-size: 1.35rem; }
+    .section-header { padding: 16px; }
+    thead th, tbody td { padding: 8px 10px; font-size: 0.78rem; }
+    .indicators-grid { padding: 16px; gap: 12px; }
+    .revenue-section { padding: 16px; }
+    input[type="number"] { max-width: 100px; }
+  }
+
+  /* ---- Dashboard visual ---- */
+  .dashboard-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: oklch(20% 0.01 250 / 0.55);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .dashboard-overlay.open { display: flex; }
+
+  .dashboard-panel {
+    background: var(--surface);
+    border-radius: 16px;
+    max-width: 960px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 24px 64px oklch(20% 0.02 250 / 0.35);
+  }
+
+  .dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-light);
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    z-index: 1;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .dashboard-header h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .dashboard-close {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: var(--text-muted);
+    padding: 4px 10px;
+    border-radius: 6px;
+    line-height: 1;
+  }
+
+  .dashboard-close:hover { background: var(--surface-alt); }
+
+  .dashboard-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .dash-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+  }
+
+  .dash-kpi {
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--border-light);
+    background: var(--surface-alt);
+  }
+
+  .dash-kpi.highlight {
+    border-color: var(--accent);
+    background: var(--accent-surface);
+  }
+
+  .dash-kpi-label {
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+
+  .dash-kpi-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .dash-kpi.highlight .dash-kpi-value { color: var(--accent); }
+
+  .dash-charts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  @media (max-width: 700px) {
+    .dash-charts-grid { grid-template-columns: 1fr; }
+  }
+
+  .dash-chart-card {
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 20px;
+  }
+
+  .dash-chart-card.full { grid-column: 1 / -1; }
+
+  .dash-chart-title {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--text-primary);
+  }
+
+  .dash-chart-flex {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .dash-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 0.75rem;
+    flex: 1;
+    min-width: 160px;
+  }
+
+  .dash-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .dash-legend-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  .dash-legend-label {
+    flex: 1;
+    color: var(--text-secondary);
+  }
+
+  .dash-legend-value {
+    font-weight: 600;
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+  }
+</style>
+
+
+<div class="container">
+  <header>
+    <h1>Planejamento Financeiro: Evento Corporativo</h1>
+    <p>Modelo de custos e indicadores econômicos para eventos de escritórios de advocacia. Preencha os valores para calcular automaticamente ROI, Break-even e Payback.</p>
+  </header>
+
+  <!-- RECEITAS ESPERADAS -->
+  <div class="section">
+    <div class="section-header">
+      <h2>Receita Esperada do Evento</h2>
+      <span class="badge">Projeção</span>
+    </div>
+    <div class="revenue-section">
+      <div class="revenue-field">
+        <label>Inscrições / Ingressos (R$)</label>
+        <input type="number" id="rev-tickets" value="50000" oninput="recalculate()">
+      </div>
+      <div class="revenue-field">
+        <label>Patrocínios (R$)</label>
+        <input type="number" id="rev-sponsors" value="30000" oninput="recalculate()">
+      </div>
+      <div class="revenue-field">
+        <label>Captação de Novos Clientes (R$)</label>
+        <input type="number" id="rev-clients" value="80000" oninput="recalculate()">
+      </div>
+      <div class="revenue-field">
+        <label>Outras Receitas (R$)</label>
+        <input type="number" id="rev-other" value="0" oninput="recalculate()">
+      </div>
+    </div>
+    <div class="note">
+      A receita de captação de novos clientes pode ser estimada com base no ticket médio dos serviços advocatícios multiplicado pela conversão esperada do evento.
+    </div>
+  </div>
+
+  <!-- CUSTOS FIXOS -->
+  <div class="section">
+    <div class="section-header">
+      <h2>Custos Fixos</h2>
+      <span class="badge">Independem do nº de participantes</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Categoria</th>
+          <th>Descrição</th>
+          <th>Qtd</th>
+          <th>Valor Unitário (R$)</th>
+          <th>Total (R$)</th>
+        </tr>
+      </thead>
+      <tbody id="fixed-costs"><tr>
+      <td>
+        <div class="category-label">Locação do Espaço</div>
+        <div class="category-desc">Salão, auditório ou hotel</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="0" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="8000" data-type="fixed-costs" data-index="0" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;8.000,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Sonorização e Iluminação</div>
+        <div class="category-desc">Equipamentos audiovisuais e técnico</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="1" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="4500" data-type="fixed-costs" data-index="1" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;4.500,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Decoração e Ambientação</div>
+        <div class="category-desc">Cenografia, flores, painéis</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="2" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="3500" data-type="fixed-costs" data-index="2" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;3.500,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Marketing e Divulgação</div>
+        <div class="category-desc">Anúncios, e-mail marketing, mídia social</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="3" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="5000" data-type="fixed-costs" data-index="3" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;5.000,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Palestrantes / Convidados</div>
+        <div class="category-desc">Cachê e hospedagem de speakers</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="2" data-type="fixed-costs" data-index="4" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="4000" data-type="fixed-costs" data-index="4" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;8.000,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Fotografia e Filmagem</div>
+        <div class="category-desc">Profissionais e edição</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="5" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="3000" data-type="fixed-costs" data-index="5" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;3.000,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Equipe de Apoio / Staff</div>
+        <div class="category-desc">Recepcionistas, seguranças, coordenação</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="8" data-type="fixed-costs" data-index="6" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="500" data-type="fixed-costs" data-index="6" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;4.000,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Transmissão Online</div>
+        <div class="category-desc">Plataforma de streaming (se híbrido)</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="7" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="2000" data-type="fixed-costs" data-index="7" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;2.000,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Seguros e Licenças</div>
+        <div class="category-desc">Seguro do evento e alvarás</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="8" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="1500" data-type="fixed-costs" data-index="8" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;1.500,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Contingência (10%)</div>
+        <div class="category-desc">Reserva para imprevistos</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="1" data-type="fixed-costs" data-index="9" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="3500" data-type="fixed-costs" data-index="9" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;3.500,00</td>
+    </tr><tr class="subtotal-row">
+    <td colspan="4" style="text-align:right; font-weight:600;">Subtotal</td>
+    <td class="currency" style="font-weight:600;">R$&nbsp;43.000,00</td>
+  </tr></tbody>
+    </table>
+  </div>
+
+  <!-- CUSTOS VARIÁVEIS -->
+  <div class="section">
+    <div class="section-header">
+      <h2>Custos Variáveis</h2>
+      <span class="badge">Proporcionais ao nº de participantes</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Categoria</th>
+          <th>Descrição</th>
+          <th>Qtd</th>
+          <th>Valor Unitário (R$)</th>
+          <th>Total (R$)</th>
+        </tr>
+      </thead>
+      <tbody id="variable-costs"><tr>
+      <td>
+        <div class="category-label">Coffee Break / Catering</div>
+        <div class="category-desc">Alimentação por pessoa</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="150" data-type="variable-costs" data-index="0" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="85" data-type="variable-costs" data-index="0" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;12.750,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Material Impresso</div>
+        <div class="category-desc">Pastas, crachás, programação</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="150" data-type="variable-costs" data-index="1" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="25" data-type="variable-costs" data-index="1" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;3.750,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Brindes Corporativos</div>
+        <div class="category-desc">Kits personalizados para participantes</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="150" data-type="variable-costs" data-index="2" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="45" data-type="variable-costs" data-index="2" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;6.750,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Estacionamento / Transporte</div>
+        <div class="category-desc">Vouchers ou manobristas por pessoa</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="80" data-type="variable-costs" data-index="3" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="30" data-type="variable-costs" data-index="3" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;2.400,00</td>
+    </tr><tr>
+      <td>
+        <div class="category-label">Certificados</div>
+        <div class="category-desc">Impressão e envio de certificados</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="150" data-type="variable-costs" data-index="4" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="12" data-type="variable-costs" data-index="4" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">R$&nbsp;1.800,00</td>
+    </tr><tr class="subtotal-row">
+    <td colspan="4" style="text-align:right; font-weight:600;">Subtotal</td>
+    <td class="currency" style="font-weight:600;">R$&nbsp;27.450,00</td>
+  </tr></tbody>
+    </table>
+  </div>
+
+  <!-- RESUMO DE CUSTOS -->
+  <div class="section">
+    <div class="section-header">
+      <h2>Resumo Financeiro</h2>
+    </div>
+    <table>
+      <tbody>
+        <tr>
+          <td class="category-label">Total Custos Fixos</td>
+          <td class="currency" style="text-align:right" id="sum-fixed">R$&nbsp;43.000,00</td>
+        </tr>
+        <tr>
+          <td class="category-label">Total Custos Variáveis</td>
+          <td class="currency" style="text-align:right" id="sum-variable">R$&nbsp;27.450,00</td>
+        </tr>
+        <tr class="total-row">
+          <td>Investimento Total</td>
+          <td style="text-align:right" id="sum-total">R$&nbsp;70.450,00</td>
+        </tr>
+        <tr>
+          <td class="category-label">Receita Total Esperada</td>
+          <td class="currency" style="text-align:right" id="sum-revenue">R$&nbsp;160.000,00</td>
+        </tr>
+        <tr>
+          <td class="category-label">Lucro Líquido Projetado</td>
+          <td class="currency" style="text-align:right" id="sum-profit">R$&nbsp;89.550,00</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- INDICADORES ECONÔMICOS -->
+  <div class="section">
+    <div class="section-header">
+      <h2>Indicadores Econômicos</h2>
+      <span class="badge">Calculados automaticamente</span>
+    </div>
+    <div class="indicators-grid">
+      <div class="indicator-card highlight">
+        <div class="indicator-label">ROI (Retorno sobre Investimento)</div>
+        <div class="indicator-value" id="ind-roi">127.1%</div>
+        <div class="indicator-formula">(Receita Total - Custo Total) / Custo Total × 100</div>
+        <div class="indicator-status status-positive" id="roi-status">Excelente</div>
+      </div>
+      <div class="indicator-card">
+        <div class="indicator-label">Break-even (Ponto de Equilíbrio)</div>
+        <div class="indicator-value" id="ind-breakeven">49 participantes</div>
+        <div class="indicator-formula">Custos Fixos / (Receita por participante - Custo variável por participante)</div>
+        <div class="indicator-status status-positive" id="be-status">Meta alcançável</div>
+      </div>
+      <div class="indicator-card">
+        <div class="indicator-label">Payback (Tempo de Retorno)</div>
+        <div class="indicator-value" id="ind-payback">2.8 meses</div>
+        <div class="indicator-formula">Investimento Total / Receita Mensal Gerada pós-evento</div>
+        <div class="indicator-status status-positive" id="pb-status">Retorno rápido</div>
+      </div>
+    </div>
+    <div class="revenue-section" style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <div class="revenue-field">
+        <label>Nº de participantes esperados</label>
+        <input type="number" id="participants" value="150" oninput="recalculate()">
+      </div>
+      <div class="revenue-field">
+        <label>Receita mensal estimada pós-evento (R$)</label>
+        <input type="number" id="monthly-revenue" value="25000" oninput="recalculate()">
+      </div>
+    </div>
+    <div class="note">
+      O Payback considera a receita mensal gerada por novos clientes captados durante o evento. O Break-even indica quantos participantes pagantes são necessários para cobrir os custos fixos.
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn" onclick="resetAll()">Limpar Valores</button>
+    <button class="btn" onclick="window.print()">Imprimir</button>
+    <button class="btn" onclick="copyDataForExcel(event)">📋 Copiar Dados (colar no Excel)</button>
+    <button class="btn" onclick="showDashboard()">📈 Ver Dashboard</button>
+    <button class="btn-primary btn" onclick="exportToExcel()">📊 Baixar Planilha Excel</button>
+  </div>
+</div>
+
+<div class="dashboard-overlay" id="dashboard-overlay" onclick="if(event.target===this) hideDashboard()">
+  <div class="dashboard-panel">
+    <div class="dashboard-header">
+      <h2>📈 Dashboard do Evento</h2>
+      <button class="dashboard-close" onclick="hideDashboard()" aria-label="Fechar">✕</button>
+    </div>
+    <div class="dashboard-body" id="dashboard-body">
+      <!-- preenchido dinamicamente por renderDashboard() -->
+    </div>
+  </div>
+</div>
+
+<script data-activated="true">
+const fixedCosts = [
+  { name: "Locação do Espaço", desc: "Salão, auditório ou hotel", qty: 1, unit: 8000, cat: "Local & Estrutura", tipo: "Fixo" },
+  { name: "Sonorização e Iluminação", desc: "Equipamentos audiovisuais e técnico", qty: 1, unit: 4500, cat: "Local & Estrutura", tipo: "Fixo" },
+  { name: "Decoração e Ambientação", desc: "Cenografia, flores, painéis", qty: 1, unit: 3500, cat: "Local & Estrutura", tipo: "Fixo" },
+  { name: "Marketing e Divulgação", desc: "Anúncios, e-mail marketing, mídia social", qty: 1, unit: 5000, cat: "Marketing & Divulgação", tipo: "Fixo" },
+  { name: "Palestrantes / Convidados", desc: "Cachê e hospedagem de speakers", qty: 2, unit: 4000, cat: "Equipe & Palestrantes", tipo: "Fixo" },
+  { name: "Fotografia e Filmagem", desc: "Profissionais e edição", qty: 1, unit: 3000, cat: "Registro & Mídia", tipo: "Fixo" },
+  { name: "Equipe de Apoio / Staff", desc: "Recepcionistas, seguranças, coordenação", qty: 8, unit: 500, cat: "Equipe & Palestrantes", tipo: "Fixo" },
+  { name: "Transmissão Online", desc: "Plataforma de streaming (se híbrido)", qty: 1, unit: 2000, cat: "Registro & Mídia", tipo: "Fixo" },
+  { name: "Seguros e Licenças", desc: "Seguro do evento e alvarás", qty: 1, unit: 1500, cat: "Materiais & Documentação", tipo: "Fixo" },
+  { name: "Contingência (10%)", desc: "Reserva para imprevistos", qty: 1, unit: 3500, cat: "Contingência & Extras", tipo: "Imprevisto" },
+];
+
+const variableCosts = [
+  { name: "Coffee Break / Catering", desc: "Alimentação por pessoa", qty: 150, unit: 85, cat: "Coffee Break", tipo: "Variável" },
+  { name: "Material Impresso", desc: "Pastas, crachás, programação", qty: 150, unit: 25, cat: "Materiais & Documentação", tipo: "Variável" },
+  { name: "Brindes Corporativos", desc: "Kits personalizados para participantes", qty: 150, unit: 45, cat: "Brindes", tipo: "Variável" },
+  { name: "Estacionamento / Transporte", desc: "Vouchers ou manobristas por pessoa", qty: 80, unit: 30, cat: "Logística", tipo: "Variável" },
+  { name: "Certificados", desc: "Impressão e envio de certificados", qty: 150, unit: 12, cat: "Materiais & Documentação", tipo: "Variável" },
+];
+
+function formatCurrency(value) {
+  return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+}
+
+function renderTable(containerId, items) {
+  const tbody = document.getElementById(containerId);
+  tbody.innerHTML = '';
+
+  items.forEach((item, i) => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>
+        <div class="category-label">${item.name}</div>
+        <div class="category-desc">${item.desc}</div>
+      </td>
+      <td></td>
+      <td><input type="number" class="qty-input" value="${item.qty}" data-type="${containerId}" data-index="${i}" data-field="qty" oninput="updateItem(this)"></td>
+      <td style="text-align:right"><input type="number" value="${item.unit}" data-type="${containerId}" data-index="${i}" data-field="unit" oninput="updateItem(this)"></td>
+      <td class="currency">${formatCurrency(item.qty * item.unit)}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+
+  // Total row
+  const total = items.reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalTr = document.createElement('tr');
+  totalTr.className = 'subtotal-row';
+  totalTr.innerHTML = `
+    <td colspan="4" style="text-align:right; font-weight:600;">Subtotal</td>
+    <td class="currency" style="font-weight:600;">${formatCurrency(total)}</td>
+  `;
+  tbody.appendChild(totalTr);
+}
+
+function updateItem(input) {
+  const type = input.dataset.type;
+  const index = parseInt(input.dataset.index);
+  const field = input.dataset.field;
+  const items = type === 'fixed-costs' ? fixedCosts : variableCosts;
+  items[index][field] = parseFloat(input.value) || 0;
+  renderTable(type, items);
+  recalculate();
+}
+
+function getRevenue() {
+  const tickets = parseFloat(document.getElementById('rev-tickets').value) || 0;
+  const sponsors = parseFloat(document.getElementById('rev-sponsors').value) || 0;
+  const clients = parseFloat(document.getElementById('rev-clients').value) || 0;
+  const other = parseFloat(document.getElementById('rev-other').value) || 0;
+  return tickets + sponsors + clients + other;
+}
+
+function recalculate() {
+  const totalFixed = fixedCosts.reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalVariable = variableCosts.reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalCost = totalFixed + totalVariable;
+  const totalRevenue = getRevenue();
+  const profit = totalRevenue - totalCost;
+
+  document.getElementById('sum-fixed').textContent = formatCurrency(totalFixed);
+  document.getElementById('sum-variable').textContent = formatCurrency(totalVariable);
+  document.getElementById('sum-total').textContent = formatCurrency(totalCost);
+  document.getElementById('sum-revenue').textContent = formatCurrency(totalRevenue);
+  document.getElementById('sum-profit').textContent = formatCurrency(profit);
+
+  // ROI
+  const roi = totalCost > 0 ? ((totalRevenue - totalCost) / totalCost * 100) : 0;
+  document.getElementById('ind-roi').textContent = roi.toFixed(1) + '%';
+  const roiStatus = document.getElementById('roi-status');
+  if (roi > 20) { roiStatus.textContent = 'Excelente'; roiStatus.className = 'indicator-status status-positive'; }
+  else if (roi > 0) { roiStatus.textContent = 'Positivo'; roiStatus.className = 'indicator-status status-positive'; }
+  else if (roi === 0) { roiStatus.textContent = 'Neutro'; roiStatus.className = 'indicator-status status-warning'; }
+  else { roiStatus.textContent = 'Negativo'; roiStatus.className = 'indicator-status status-negative'; }
+
+  // Break-even
+  const participants = parseFloat(document.getElementById('participants').value) || 1;
+  const revenuePerParticipant = totalRevenue / participants;
+  const variableCostPerParticipant = totalVariable / participants;
+  const contribution = revenuePerParticipant - variableCostPerParticipant;
+  const breakeven = contribution > 0 ? Math.ceil(totalFixed / contribution) : 0;
+  document.getElementById('ind-breakeven').textContent = breakeven + ' participantes';
+  const beStatus = document.getElementById('be-status');
+  if (breakeven <= participants * 0.6) { beStatus.textContent = 'Meta alcançável'; beStatus.className = 'indicator-status status-positive'; }
+  else if (breakeven <= participants) { beStatus.textContent = 'Apertado'; beStatus.className = 'indicator-status status-warning'; }
+  else { beStatus.textContent = 'Acima da capacidade'; beStatus.className = 'indicator-status status-negative'; }
+
+  // Payback
+  const monthlyRevenue = parseFloat(document.getElementById('monthly-revenue').value) || 1;
+  const payback = totalCost / monthlyRevenue;
+  document.getElementById('ind-payback').textContent = payback.toFixed(1) + ' meses';
+  const pbStatus = document.getElementById('pb-status');
+  if (payback <= 3) { pbStatus.textContent = 'Retorno rápido'; pbStatus.className = 'indicator-status status-positive'; }
+  else if (payback <= 6) { pbStatus.textContent = 'Aceitável'; pbStatus.className = 'indicator-status status-warning'; }
+  else { pbStatus.textContent = 'Retorno lento'; pbStatus.className = 'indicator-status status-negative'; }
+
+  renderTable('fixed-costs', fixedCosts);
+  renderTable('variable-costs', variableCosts);
+}
+
+function resetAll() {
+  fixedCosts.forEach(it => { it.qty = 0; it.unit = 0; });
+  variableCosts.forEach(it => { it.qty = 0; it.unit = 0; });
+  document.getElementById('rev-tickets').value = 0;
+  document.getElementById('rev-sponsors').value = 0;
+  document.getElementById('rev-clients').value = 0;
+  document.getElementById('rev-other').value = 0;
+  document.getElementById('participants').value = 1;
+  document.getElementById('monthly-revenue').value = 1;
+  recalculate();
+}
+
+/* ============================================================
+   EXPORTAÇÃO PARA EXCEL (.xlsx real, gerado no navegador,
+   sem bibliotecas externas e sem precisar de internet)
+   ============================================================ */
+
+// ---- Sistema de estilos (fontes, preenchimentos, bordas, formatos) ----
+const xlsxFonts = [{ name: 'Arial', size: 10 }]; // índice 0 = padrão
+const xlsxFills = [null, null]; // índices 0 e 1 reservados (none/gray125) pelo padrão OOXML
+const xlsxBorders = [{ none: true }]; // índice 0 = sem borda
+const xlsxNumFmts = [];
+const xlsxCellXfs = [{ fontId: 0, fillId: 0, borderId: 0, numFmtId: 0, align: null }]; // índice 0 = normal
+const xlsxCache = { font: new Map(), fill: new Map(), border: new Map(), numFmt: new Map(), xf: new Map() };
+
+function xlsxAddFont(def) {
+  const key = JSON.stringify(def);
+  if (xlsxCache.font.has(key)) return xlsxCache.font.get(key);
+  const idx = xlsxFonts.length;
+  xlsxFonts.push(def);
+  xlsxCache.font.set(key, idx);
+  return idx;
+}
+
+function xlsxAddFill(colorHex) {
+  const key = colorHex || 'none';
+  if (xlsxCache.fill.has(key)) return xlsxCache.fill.get(key);
+  const idx = xlsxFills.length;
+  xlsxFills.push(colorHex);
+  xlsxCache.fill.set(key, idx);
+  return idx;
+}
+
+function xlsxAddBorder(thin) {
+  const key = thin ? 'thin' : 'none';
+  if (xlsxCache.border.has(key)) return xlsxCache.border.get(key);
+  const idx = xlsxBorders.length;
+  xlsxBorders.push({ thin });
+  xlsxCache.border.set(key, idx);
+  return idx;
+}
+
+function xlsxAddNumFmt(code) {
+  if (!code) return 0;
+  if (xlsxCache.numFmt.has(code)) return xlsxCache.numFmt.get(code);
+  const id = 164 + xlsxNumFmts.length;
+  xlsxNumFmts.push({ id, code });
+  xlsxCache.numFmt.set(code, id);
+  return id;
+}
+
+// style({font,color,bold,size}, fillColorHex, borderThinBool, numFmtCode, {h,v,wrap})
+function xlsxStyle(fontOpts, fillColorHex, borderThin, numFmtCode, align) {
+  const fontId = xlsxAddFont({
+    bold: !!(fontOpts && fontOpts.bold),
+    size: (fontOpts && fontOpts.size) || 10,
+    color: (fontOpts && fontOpts.color) || '000000'
+  });
+  const fillId = xlsxAddFill(fillColorHex || null);
+  const borderId = xlsxAddBorder(!!borderThin);
+  const numFmtId = xlsxAddNumFmt(numFmtCode);
+  const alignKey = align ? `${align.h || ''}|${align.v || ''}|${align.wrap ? 1 : 0}` : '';
+  const key = `${fontId}|${fillId}|${borderId}|${numFmtId}|${alignKey}`;
+  if (xlsxCache.xf.has(key)) return xlsxCache.xf.get(key);
+  const idx = xlsxCellXfs.length;
+  xlsxCellXfs.push({ fontId, fillId, borderId, numFmtId, align });
+  xlsxCache.xf.set(key, idx);
+  return idx;
+}
+
+const CURRENCY_FMT = '"R$ "#,##0;"(R$ "#,##0\\);\\-';
+const PERCENT_FMT = '0.0%';
+
+// Estilos nomeados reutilizados na montagem das planilhas
+const ST = {
+  title: () => xlsxStyle({ bold: true, size: 14, color: 'FFFFFF' }, '6B0F1A', false, null, { h: 'left', v: 'center' }),
+  subtitle: () => xlsxStyle({ size: 10, color: 'FFFFFF' }, 'A52A37', false, null, { h: 'left', v: 'center' }),
+  sectionTitle: () => xlsxStyle({ bold: true, size: 11, color: '6B0F1A' }, null, false, null, { h: 'left' }),
+  tableHeaderDark: () => xlsxStyle({ bold: true, size: 10, color: 'FFFFFF' }, '6B0F1A', true, null, { h: 'center', v: 'center', wrap: true }),
+  tableHeaderMed: () => xlsxStyle({ bold: true, size: 10, color: 'FFFFFF' }, 'A52A37', true, null, { h: 'center', v: 'center', wrap: true }),
+  catText: (fill) => xlsxStyle({ size: 9 }, fill, true, null, { h: 'left', v: 'center', wrap: true }),
+  catCenter: (fill) => xlsxStyle({ size: 9 }, fill, true, null, { h: 'center', v: 'center' }),
+  catCurrency: (fill) => xlsxStyle({ size: 9 }, fill, true, CURRENCY_FMT, { h: 'right', v: 'center' }),
+  inputCurrency: () => xlsxStyle({ size: 9, color: '0000FF' }, 'FFFFCC', true, CURRENCY_FMT, { h: 'right', v: 'center' }),
+  labelBold: () => xlsxStyle({ bold: true, size: 10 }, null, false, null, { h: 'left' }),
+  valueCurrency: () => xlsxStyle({ size: 10 }, null, false, CURRENCY_FMT, { h: 'right' }),
+  valueCurrencyBold: () => xlsxStyle({ bold: true, size: 10 }, null, false, CURRENCY_FMT, { h: 'right' }),
+  valuePercent: () => xlsxStyle({ size: 10 }, null, false, PERCENT_FMT, { h: 'right' }),
+  inputValueBox: () => xlsxStyle({ bold: true, size: 10, color: '0000FF' }, 'FFFFCC', true, null, { h: 'center' }),
+  subtotalLabel: () => xlsxStyle({ bold: true, size: 9 }, 'EFEFEF', true, null, { h: 'right' }),
+  subtotalValue: () => xlsxStyle({ bold: true, size: 9 }, 'EFEFEF', true, CURRENCY_FMT, { h: 'right' }),
+  totalLabel: () => xlsxStyle({ bold: true, size: 11, color: 'FFFFFF' }, '6B0F1A', true, null, { h: 'left' }),
+  totalValue: () => xlsxStyle({ bold: true, size: 11, color: 'FFFFFF' }, '6B0F1A', true, CURRENCY_FMT, { h: 'right' }),
+  greenLink: () => xlsxStyle({ size: 10, color: '008000' }, null, false, CURRENCY_FMT, { h: 'right' }),
+  greenLinkInt: () => xlsxStyle({ size: 10, color: '008000' }, null, false, '"R$ "#,##0', { h: 'right' }),
+  plainLabel: () => xlsxStyle({ size: 10 }, null, false, null, { h: 'left' }),
+  plainCurrency: () => xlsxStyle({ size: 10 }, null, false, '"R$ "#,##0', { h: 'right' }),
+};
+
+const CATEGORY_PALETTE = ['F3E0E2', 'EAF0F5', 'FBF1E0', 'EFEFEF', 'EAF3EA', 'FCE9D6'];
+
+function xlsxBuildStylesXml() {
+  let out = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+  out += '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">';
+
+  out += `<numFmts count="${xlsxNumFmts.length}">`;
+  xlsxNumFmts.forEach(nf => {
+    out += `<numFmt numFmtId="${nf.id}" formatCode="${xlsxEscape(nf.code)}"/>`;
+  });
+  out += '</numFmts>';
+
+  out += `<fonts count="${xlsxFonts.length}">`;
+  xlsxFonts.forEach(f => {
+    out += '<font>';
+    if (f.bold) out += '<b/>';
+    out += `<sz val="${f.size || 10}"/>`;
+    out += `<color rgb="FF${(f.color || '000000')}"/>`;
+    out += '<name val="Arial"/>';
+    out += '</font>';
+  });
+  out += '</fonts>';
+
+  out += `<fills count="${xlsxFills.length}">`;
+  xlsxFills.forEach((fill, i) => {
+    if (i === 0) { out += '<fill><patternFill patternType="none"/></fill>'; return; }
+    if (i === 1) { out += '<fill><patternFill patternType="gray125"/></fill>'; return; }
+    if (!fill) { out += '<fill><patternFill patternType="none"/></fill>'; return; }
+    out += `<fill><patternFill patternType="solid"><fgColor rgb="FF${fill}"/><bgColor indexed="64"/></patternFill></fill>`;
+  });
+  out += '</fills>';
+
+  out += `<borders count="${xlsxBorders.length}">`;
+  xlsxBorders.forEach(b => {
+    if (b.thin) {
+      out += '<border><left style="thin"><color indexed="64"/></left><right style="thin"><color indexed="64"/></right><top style="thin"><color indexed="64"/></top><bottom style="thin"><color indexed="64"/></bottom><diagonal/></border>';
+    } else {
+      out += '<border><left/><right/><top/><bottom/><diagonal/></border>';
+    }
+  });
+  out += '</borders>';
+
+  out += '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>';
+
+  out += `<cellXfs count="${xlsxCellXfs.length}">`;
+  xlsxCellXfs.forEach(xf => {
+    const applyAlign = xf.align ? 1 : 0;
+    out += `<xf numFmtId="${xf.numFmtId}" fontId="${xf.fontId}" fillId="${xf.fillId}" borderId="${xf.borderId}" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyNumberFormat="${xf.numFmtId ? 1 : 0}" applyAlignment="${applyAlign}">`;
+    if (xf.align) {
+      out += `<alignment horizontal="${xf.align.h || 'general'}" vertical="${xf.align.v || 'bottom'}" wrapText="${xf.align.wrap ? 1 : 0}"/>`;
+    }
+    out += '</xf>';
+  });
+  out += '</cellXfs>';
+  out += '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>';
+
+  out += '</styleSheet>';
+  return out;
+}
+
+function xlsxColName(index) {
+  let name = '';
+  let n = index;
+  do {
+    name = String.fromCharCode(65 + (n % 26)) + name;
+    n = Math.floor(n / 26) - 1;
+  } while (n >= 0);
+  return name;
+}
+
+function xlsxEscape(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+// rows: array of arrays of cell defs: { v: number, str: string, f: 'FORMULA', s: styleIdx }
+// merges: array of 'A1:G1' strings
+// colWidths: array of widths (in caracteres) por coluna (0-indexed)
+function xlsxBuildSheetXml(rows, merges, colWidths) {
+  let out = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+  out += '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">';
+
+  if (colWidths && colWidths.length) {
+    out += '<cols>';
+    colWidths.forEach((w, i) => {
+      out += `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`;
+    });
+    out += '</cols>';
+  }
+
+  out += '<sheetData>';
+  rows.forEach((row, rIdx) => {
+    const rNum = rIdx + 1;
+    out += `<row r="${rNum}">`;
+    row.forEach((cell, cIdx) => {
+      if (cell === null || cell === undefined) return;
+      const ref = xlsxColName(cIdx) + rNum;
+      const sAttr = cell.s ? ` s="${cell.s}"` : '';
+      if (cell.f) {
+        out += `<c r="${ref}"${sAttr}><f>${xlsxEscape(cell.f)}</f></c>`;
+      } else if (typeof cell.v === 'number' && isFinite(cell.v)) {
+        out += `<c r="${ref}"${sAttr}><v>${cell.v}</v></c>`;
+      } else {
+        const text = (cell.str === null || cell.str === undefined) ? '' : String(cell.str);
+        out += `<c r="${ref}"${sAttr} t="inlineStr"><is><t xml:space="preserve">${xlsxEscape(text)}</t></is></c>`;
+      }
+    });
+    out += '</row>';
+  });
+  out += '</sheetData>';
+
+  if (merges && merges.length) {
+    out += `<mergeCells count="${merges.length}">`;
+    merges.forEach(m => { out += `<mergeCell ref="${m}"/>`; });
+    out += '</mergeCells>';
+  }
+
+  out += '</worksheet>';
+  return out;
+}
+
+// ---- utilidades de ZIP (armazenamento sem compressão, formato válido) ----
+const CRC_TABLE = (() => {
+  const table = new Uint32Array(256);
+  for (let n = 0; n < 256; n++) {
+    let c = n;
+    for (let k = 0; k < 8; k++) {
+      c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+    }
+    table[n] = c;
+  }
+  return table;
+})();
+
+function crc32(bytes) {
+  let crc = 0xFFFFFFFF;
+  for (let i = 0; i < bytes.length; i++) {
+    crc = CRC_TABLE[(crc ^ bytes[i]) & 0xFF] ^ (crc >>> 8);
+  }
+  return (crc ^ 0xFFFFFFFF) >>> 0;
+}
+
+function strToBytes(str) {
+  return new TextEncoder().encode(str);
+}
+
+async function deflateRawBytes(bytes) {
+  if (typeof CompressionStream === 'undefined') return null;
+  try {
+    const cs = new CompressionStream('deflate-raw');
+    const stream = new Blob([bytes]).stream().pipeThrough(cs);
+    const buf = await new Response(stream).arrayBuffer();
+    return new Uint8Array(buf);
+  } catch (e) {
+    console.warn('CompressionStream indisponível, usando armazenamento sem compressão:', e);
+    return null;
+  }
+}
+
+async function buildZip(files) {
+  // files: [{ name: 'path/in/zip.xml', content: 'string' }, ...]
+  const localParts = [];
+  const centralParts = [];
+  let offset = 0;
+  const dosTime = 0;
+  const dosDate = 0x21;
+
+  for (const file of files) {
+    const nameBytes = strToBytes(file.name);
+    const dataBytes = strToBytes(file.content);
+    const crc = crc32(dataBytes);
+    const uncompSize = dataBytes.length;
+
+    let payload = dataBytes;
+    let method = 0; // 0 = stored (sem compressão)
+    const deflated = await deflateRawBytes(dataBytes);
+    if (deflated && deflated.length < dataBytes.length) {
+      payload = deflated;
+      method = 8; // 8 = deflate (compressão padrão usada por arquivos xlsx reais)
+    }
+    const compSize = payload.length;
+
+    const localHeader = new Uint8Array(30 + nameBytes.length);
+    const lv = new DataView(localHeader.buffer);
+    lv.setUint32(0, 0x04034b50, true);
+    lv.setUint16(4, 20, true);
+    lv.setUint16(6, 0, true);
+    lv.setUint16(8, method, true);
+    lv.setUint16(10, dosTime, true);
+    lv.setUint16(12, dosDate, true);
+    lv.setUint32(14, crc, true);
+    lv.setUint32(18, compSize, true);
+    lv.setUint32(22, uncompSize, true);
+    lv.setUint16(26, nameBytes.length, true);
+    lv.setUint16(28, 0, true);
+    localHeader.set(nameBytes, 30);
+
+    localParts.push(localHeader, payload);
+
+    const centralHeader = new Uint8Array(46 + nameBytes.length);
+    const cv = new DataView(centralHeader.buffer);
+    cv.setUint32(0, 0x02014b50, true);
+    cv.setUint16(4, 20, true);
+    cv.setUint16(6, 20, true);
+    cv.setUint16(8, 0, true);
+    cv.setUint16(10, method, true);
+    cv.setUint16(12, dosTime, true);
+    cv.setUint16(14, dosDate, true);
+    cv.setUint32(16, crc, true);
+    cv.setUint32(20, compSize, true);
+    cv.setUint32(24, uncompSize, true);
+    cv.setUint16(28, nameBytes.length, true);
+    cv.setUint16(30, 0, true);
+    cv.setUint16(32, 0, true);
+    cv.setUint16(34, 0, true);
+    cv.setUint16(36, 0, true);
+    cv.setUint32(38, 0, true);
+    cv.setUint32(42, offset, true);
+    centralHeader.set(nameBytes, 46);
+
+    centralParts.push(centralHeader);
+    offset += localHeader.length + payload.length;
+  }
+
+  const centralOffset = offset;
+  let centralSize = 0;
+  centralParts.forEach(p => centralSize += p.length);
+
+  const end = new Uint8Array(22);
+  const ev = new DataView(end.buffer);
+  ev.setUint32(0, 0x06054b50, true);
+  ev.setUint16(4, 0, true);
+  ev.setUint16(6, 0, true);
+  ev.setUint16(8, files.length, true);
+  ev.setUint16(10, files.length, true);
+  ev.setUint32(12, centralSize, true);
+  ev.setUint32(16, centralOffset, true);
+  ev.setUint16(20, 0, true);
+
+  const allParts = [...localParts, ...centralParts, end];
+  const totalLen = allParts.reduce((s, p) => s + p.length, 0);
+  const zipBytes = new Uint8Array(totalLen);
+  let pos = 0;
+  allParts.forEach(p => { zipBytes.set(p, pos); pos += p.length; });
+  return zipBytes;
+}
+
+async function downloadXlsx(sheets, filename) {
+  const files = [];
+
+  files.push({
+    name: '[Content_Types].xml',
+    content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
+      '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
+      '<Default Extension="xml" ContentType="application/xml"/>' +
+      '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
+      '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>' +
+      sheets.map((s, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('') +
+      '</Types>'
+  });
+
+  files.push({
+    name: '_rels/.rels',
+    content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/>' +
+      '</Relationships>'
+  });
+
+  files.push({
+    name: 'xl/workbook.xml',
+    content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">' +
+      '<sheets>' +
+      sheets.map((s, i) => `<sheet name="${xlsxEscape(s.name)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('') +
+      '</sheets>' +
+      '<calcPr fullCalcOnLoad="1"/>' +
+      '</workbook>'
+  });
+
+  files.push({
+    name: 'xl/_rels/workbook.xml.rels',
+    content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      sheets.map((s, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('') +
+      `<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>` +
+      '</Relationships>'
+  });
+
+  files.push({ name: 'xl/styles.xml', content: xlsxBuildStylesXml() });
+
+  sheets.forEach((s, i) => {
+    files.push({
+      name: `xl/worksheets/sheet${i + 1}.xml`,
+      content: xlsxBuildSheetXml(s.rows, s.merges, s.colWidths)
+    });
+  });
+
+  const zipBytes = await buildZip(files);
+  triggerFileDownload(zipBytes, filename, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+}
+
+function uint8ToBase64(bytes) {
+  let binary = '';
+  const chunkSize = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunkSize) {
+    const chunk = bytes.subarray(i, i + chunkSize);
+    binary += String.fromCharCode.apply(null, chunk);
+  }
+  return btoa(binary);
+}
+
+function triggerFileDownload(bytes, filename, mimeType) {
+  // Método principal: data URI (base64) — técnica mais antiga e compatível,
+  // funciona de forma mais confiável que Blob/ObjectURL em navegadores
+  // com políticas de privacidade mais restritivas (ex.: Opera).
+  try {
+    const base64 = uint8ToBase64(bytes);
+    const a = document.createElement('a');
+    a.href = `data:${mimeType};base64,${base64}`;
+    a.download = filename;
+    a.rel = 'noopener';
+    document.body.appendChild(a);
+    a.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window }));
+    document.body.removeChild(a);
+    return;
+  } catch (e) {
+    console.warn('Falha no método data URI, tentando Blob:', e);
+  }
+
+  // Método alternativo: Blob + URL temporária
+  try {
+    const blob = new Blob([bytes], { type: mimeType });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  } catch (e) {
+    alert('Não foi possível baixar o arquivo automaticamente. Tente o botão "Copiar Dados (colar no Excel)" como alternativa.');
+    console.error('Falha total no download:', e);
+  }
+}
+
+// célula helper
+const C = {
+  txt: (str, s) => ({ str, s }),
+  num: (v, s) => ({ v, s }),
+  f: (formula, s) => ({ f: formula, s }),
+};
+
+// Ordem/categorização dos itens, compartilhada entre a exportação .xlsx e a cópia para área de transferência
+function getOrderedItems() {
+  const order = [
+    { src: fixedCosts, i: 0 }, { src: fixedCosts, i: 1 }, { src: fixedCosts, i: 2 },   // Local & Estrutura
+    { src: fixedCosts, i: 3 },                                                         // Marketing & Divulgação
+    { src: fixedCosts, i: 4 }, { src: fixedCosts, i: 6 },                              // Equipe & Palestrantes
+    { src: fixedCosts, i: 5 }, { src: fixedCosts, i: 7 },                              // Registro & Mídia
+    { src: variableCosts, i: 0 },                                                      // Coffee Break
+    { src: fixedCosts, i: 8 }, { src: variableCosts, i: 1 }, { src: variableCosts, i: 4 }, // Materiais & Documentação
+    { src: variableCosts, i: 2 },                                                      // Brindes
+    { src: variableCosts, i: 3 },                                                      // Logística
+    { src: fixedCosts, i: 9 },                                                         // Contingência & Extras
+  ];
+  return order.map(o => o.src[o.i]);
+}
+
+async function exportToExcel() {
+  const participants = document.getElementById('participants').value;
+  const monthlyRevenue = document.getElementById('monthly-revenue').value;
+  const items = getOrderedItems();
+
+  const HEADER_ROW = 4;
+  const FIRST_ITEM_ROW = HEADER_ROW + 1;
+  const LAST_ITEM_ROW = FIRST_ITEM_ROW + items.length - 1;
+
+  const planoRows = [];
+  planoRows[0] = [C.txt('Planejamento Financeiro de Evento — Escritório de Advocacia', ST.title())];
+  planoRows[1] = [C.txt(`Modelo de custos e indicadores econômicos  •  Gerado em ${new Date().toLocaleDateString('pt-BR')}`, ST.subtitle())];
+  planoRows[2] = [];
+  planoRows[3] = [
+    C.txt('Categoria', ST.tableHeaderDark()), C.txt('Item / Custo', ST.tableHeaderDark()),
+    C.txt('Descrição', ST.tableHeaderDark()), C.txt('Tipo de Custo', ST.tableHeaderDark()),
+    C.txt('Qtd', ST.tableHeaderDark()), C.txt('Valor Unitário (R$)', ST.tableHeaderDark()),
+    C.txt('Total (R$)', ST.tableHeaderDark())
+  ];
+
+  let paletteIdx = -1;
+  let lastCat = null;
+  items.forEach((it, idx) => {
+    if (it.cat !== lastCat) { paletteIdx = (paletteIdx + 1) % CATEGORY_PALETTE.length; lastCat = it.cat; }
+    const fill = CATEGORY_PALETTE[paletteIdx];
+    const r = FIRST_ITEM_ROW + idx;
+    planoRows[r - 1] = [
+      C.txt(it.cat, ST.catText(fill)),
+      C.txt(it.name, ST.catText(fill)),
+      C.txt(it.desc, ST.catText(fill)),
+      C.txt(it.tipo, ST.catCenter(fill)),
+      C.num(it.qty, ST.catCenter(fill)),
+      C.num(it.unit, ST.inputCurrency()),
+      C.f(`E${r}*F${r}`, ST.catCurrency(fill))
+    ];
+  });
+
+  const subtotalRow = LAST_ITEM_ROW + 1;
+  planoRows[subtotalRow - 1] = [
+    C.txt('INVESTIMENTO TOTAL (itens)', ST.subtotalLabel()), null, null, null, null, null,
+    C.f(`SUM(G${FIRST_ITEM_ROW}:G${LAST_ITEM_ROW})`, ST.subtotalValue())
+  ];
+  planoRows[subtotalRow] = [];
+
+  const revTitleRow = subtotalRow + 2;
+  planoRows[revTitleRow - 1] = [C.txt('RECEITA ESPERADA DO EVENTO', ST.sectionTitle())];
+  const revHeaderRow = revTitleRow + 1;
+  planoRows[revHeaderRow - 1] = [C.txt('Item', ST.tableHeaderMed()), null, null, null, null, null, C.txt('Valor (R$)', ST.tableHeaderMed())];
+
+  const tickets = parseFloat(document.getElementById('rev-tickets').value) || 0;
+  const sponsors = parseFloat(document.getElementById('rev-sponsors').value) || 0;
+  const clients = parseFloat(document.getElementById('rev-clients').value) || 0;
+  const other = parseFloat(document.getElementById('rev-other').value) || 0;
+  const revenueItems = [
+    ['Inscrições / Ingressos', tickets],
+    ['Patrocínios', sponsors],
+    ['Captação de Novos Clientes', clients],
+    ['Outras Receitas', other]
+  ];
+  const revFirstRow = revHeaderRow + 1;
+  revenueItems.forEach(([label, val], idx) => {
+    const r = revFirstRow + idx;
+    planoRows[r - 1] = [C.txt(label, ST.plainLabel()), null, null, null, null, null, C.num(val, ST.inputValueBox())];
+  });
+  const revLastRow = revFirstRow + revenueItems.length - 1;
+  const revTotalRow = revLastRow + 1;
+  planoRows[revTotalRow - 1] = [
+    C.txt('Receita Total Esperada', ST.subtotalLabel()), null, null, null, null, null,
+    C.f(`SUM(G${revFirstRow}:G${revLastRow})`, ST.subtotalValue())
+  ];
+  planoRows[revTotalRow] = [];
+
+  const resumoTitleRow = revTotalRow + 2;
+  planoRows[resumoTitleRow - 1] = [C.txt('RESUMO FINANCEIRO', ST.sectionTitle())];
+  const rFixo = resumoTitleRow + 1;
+  planoRows[rFixo - 1] = [C.txt('Total Custos Fixos', ST.plainLabel()), null, null, null, null, null,
+    C.f(`SUMIF(D${FIRST_ITEM_ROW}:D${LAST_ITEM_ROW},"Fixo",G${FIRST_ITEM_ROW}:G${LAST_ITEM_ROW})`, ST.plainCurrency())];
+  const rVar = rFixo + 1;
+  planoRows[rVar - 1] = [C.txt('Total Custos Variáveis', ST.plainLabel()), null, null, null, null, null,
+    C.f(`SUMIF(D${FIRST_ITEM_ROW}:D${LAST_ITEM_ROW},"Variável",G${FIRST_ITEM_ROW}:G${LAST_ITEM_ROW})`, ST.plainCurrency())];
+  const rImp = rVar + 1;
+  planoRows[rImp - 1] = [C.txt('Total Imprevistos', ST.plainLabel()), null, null, null, null, null,
+    C.f(`SUMIF(D${FIRST_ITEM_ROW}:D${LAST_ITEM_ROW},"Imprevisto",G${FIRST_ITEM_ROW}:G${LAST_ITEM_ROW})`, ST.plainCurrency())];
+  const rInvest = rImp + 1;
+  planoRows[rInvest - 1] = [C.txt('Investimento Total', ST.labelBold()), null, null, null, null, null,
+    C.f(`G${subtotalRow}`, ST.valueCurrencyBold())];
+  const rReceita = rInvest + 1;
+  planoRows[rReceita - 1] = [C.txt('Receita Total Esperada', ST.plainLabel()), null, null, null, null, null,
+    C.f(`G${revTotalRow}`, ST.plainCurrency())];
+  const rLucro = rReceita + 1;
+  planoRows[rLucro - 1] = [C.txt('Lucro Líquido Projetado', ST.totalLabel()), null, null, null, null, null,
+    C.f(`G${rReceita}-G${rInvest}`, ST.totalValue())];
+  planoRows[rLucro] = [];
+
+  const indTitleRow = rLucro + 2;
+  planoRows[indTitleRow - 1] = [C.txt('INDICADORES ECONÔMICOS', ST.sectionTitle())];
+  const rRoi = indTitleRow + 1;
+  planoRows[rRoi - 1] = [C.txt('ROI (Retorno sobre Investimento)', ST.plainLabel()), null, null, null, null, null,
+    C.f(`IF(G${rInvest}=0,0,(G${rReceita}-G${rInvest})/G${rInvest})`, ST.valuePercent())];
+  const rPart = rRoi + 1;
+  planoRows[rPart - 1] = [C.txt('Nº de participantes esperados', ST.plainLabel()), null, null, null, null, null,
+    C.num(parseFloat(participants) || 0, ST.inputValueBox())];
+  const rMRev = rPart + 1;
+  planoRows[rMRev - 1] = [C.txt('Receita mensal estimada pós-evento (R$)', ST.plainLabel()), null, null, null, null, null,
+    C.num(parseFloat(monthlyRevenue) || 0, ST.inputCurrency())];
+  const rBreak = rMRev + 1;
+  planoRows[rBreak - 1] = [C.txt('Break-even (participantes)', ST.plainLabel()), null, null, null, null, null,
+    C.f(`IF(G${rPart}=0,0,IF(((G${rReceita}/G${rPart})-(G${rVar}/G${rPart}))>0,ROUNDUP((G${rFixo}+G${rImp})/((G${rReceita}/G${rPart})-(G${rVar}/G${rPart})),0),0))`, ST.plainCurrency())];
+  const rPayback = rBreak + 1;
+  planoRows[rPayback - 1] = [C.txt('Payback (meses)', ST.plainLabel()), null, null, null, null, null,
+    C.f(`IF(G${rMRev}=0,0,G${rInvest}/G${rMRev})`, ST.plainCurrency())];
+
+  const planoMerges = [
+    'A1:G1', 'A2:G2',
+    `A${subtotalRow}:F${subtotalRow}`,
+    `A${revTitleRow}:G${revTitleRow}`, `A${revHeaderRow}:F${revHeaderRow}`,
+    ...revenueItems.map((_, idx) => `A${revFirstRow + idx}:F${revFirstRow + idx}`),
+    `A${revTotalRow}:F${revTotalRow}`,
+    `A${resumoTitleRow}:G${resumoTitleRow}`,
+    `A${rFixo}:F${rFixo}`, `A${rVar}:F${rVar}`, `A${rImp}:F${rImp}`, `A${rInvest}:F${rInvest}`, `A${rReceita}:F${rReceita}`, `A${rLucro}:F${rLucro}`,
+    `A${indTitleRow}:G${indTitleRow}`,
+    `A${rRoi}:F${rRoi}`, `A${rPart}:F${rPart}`, `A${rMRev}:F${rMRev}`, `A${rBreak}:F${rBreak}`, `A${rPayback}:F${rPayback}`
+  ];
+
+  // ---- Aba 2: Resumo de Custos por categoria ----
+  const categories = [];
+  items.forEach(it => { if (!categories.includes(it.cat)) categories.push(it.cat); });
+
+  const resumoRows = [];
+  resumoRows[0] = [C.txt('RESUMO DE CUSTOS POR CATEGORIA', ST.title())];
+  resumoRows[1] = [C.txt('Detalhamento por categoria — aba Plano Operacional', ST.subtitle())];
+  resumoRows[2] = [];
+  resumoRows[3] = [C.txt('Categoria', ST.tableHeaderMed()), C.txt('Custo estimado (R$)', ST.tableHeaderMed()), C.txt('% do total', ST.tableHeaderMed())];
+  const catFirstRow = 5;
+  categories.forEach((cat, idx) => {
+    const r = catFirstRow + idx;
+    resumoRows[r - 1] = [
+      C.txt(cat, ST.plainLabel()),
+      C.f(`SUMIF('Plano Operacional'!A${FIRST_ITEM_ROW}:A${LAST_ITEM_ROW},A${r},'Plano Operacional'!G${FIRST_ITEM_ROW}:G${LAST_ITEM_ROW})`, ST.greenLinkInt()),
+      C.f(`IF($B$${catFirstRow + categories.length}=0,0,B${r}/$B$${catFirstRow + categories.length})`, ST.valuePercent())
+    ];
+  });
+  const catLastRow = catFirstRow + categories.length - 1;
+  const catSubtotalRow = catLastRow + 1;
+  resumoRows[catSubtotalRow - 1] = [C.txt('Subtotal', ST.labelBold()), C.f(`SUM(B${catFirstRow}:B${catLastRow})`, ST.valueCurrencyBold())];
+  const catTotalRow = catSubtotalRow + 1;
+  resumoRows[catTotalRow - 1] = [C.txt('TOTAL GERAL', ST.totalLabel()), C.f(`B${catSubtotalRow}`, ST.totalValue())];
+  resumoRows[catTotalRow] = [];
+
+  const tipoTitleRow = catTotalRow + 2;
+  resumoRows[tipoTitleRow - 1] = [C.txt('Por tipo de custo', ST.sectionTitle())];
+  const tipoHeaderRow = tipoTitleRow + 1;
+  resumoRows[tipoHeaderRow - 1] = [C.txt('Tipo', ST.tableHeaderMed()), C.txt('Custo estimado (R$)', ST.tableHeaderMed())];
+  const tipos = ['Fixo', 'Variável', 'Imprevisto'];
+  tipos.forEach((tipo, idx) => {
+    const r = tipoHeaderRow + 1 + idx;
+    resumoRows[r - 1] = [
+      C.txt(tipo, ST.plainLabel()),
+      C.f(`SUMIF('Plano Operacional'!D${FIRST_ITEM_ROW}:D${LAST_ITEM_ROW},A${r},'Plano Operacional'!G${FIRST_ITEM_ROW}:G${LAST_ITEM_ROW})`, ST.greenLinkInt())
+    ];
+  });
+
+  const resumoMerges = ['A1:C1', 'A2:C2', `A${tipoTitleRow}:C${tipoTitleRow}`];
+
+  const sheets = [
+    { name: 'Plano Operacional', rows: planoRows, merges: planoMerges, colWidths: [22, 26, 34, 13, 8, 16, 16] },
+    { name: 'Resumo de Custos', rows: resumoRows, merges: resumoMerges, colWidths: [26, 20, 12] }
+  ];
+
+  const dateStr = new Date().toLocaleDateString('pt-BR').replace(/\//g, '-');
+  downloadXlsx(sheets, `Plano_Operacional_Evento-${dateStr}.xlsx`).catch(err => {
+    console.error('Erro ao gerar planilha:', err);
+    alert('Ocorreu um erro ao gerar a planilha. Tente o botão "Copiar Dados (colar no Excel)" como alternativa.');
+  });
+}
+
+/* ============================================================
+   COPIAR DADOS PARA ÁREA DE TRANSFERÊNCIA (colar no Excel)
+   Alternativa que funciona mesmo quando o navegador bloqueia
+   downloads (ex.: dentro de iframes restritos do ClickUp)
+   ============================================================ */
+
+function buildTsvExport() {
+  const items = getOrderedItems();
+  const tickets = parseFloat(document.getElementById('rev-tickets').value) || 0;
+  const sponsors = parseFloat(document.getElementById('rev-sponsors').value) || 0;
+  const clients = parseFloat(document.getElementById('rev-clients').value) || 0;
+  const other = parseFloat(document.getElementById('rev-other').value) || 0;
+  const totalRevenue = tickets + sponsors + clients + other;
+
+  const totalFixed = items.filter(it => it.tipo === 'Fixo').reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalVariable = items.filter(it => it.tipo === 'Variável').reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalImprevisto = items.filter(it => it.tipo === 'Imprevisto').reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalCost = totalFixed + totalVariable + totalImprevisto;
+  const profit = totalRevenue - totalCost;
+
+  const rows = [];
+  rows.push(['Categoria', 'Item / Custo', 'Descrição', 'Tipo de Custo', 'Qtd', 'Valor Unitário (R$)', 'Total (R$)']);
+  items.forEach(it => {
+    rows.push([it.cat, it.name, it.desc, it.tipo, it.qty, it.unit, it.qty * it.unit]);
+  });
+  rows.push(['INVESTIMENTO TOTAL (itens)', '', '', '', '', '', totalCost]);
+  rows.push([]);
+  rows.push(['RECEITA ESPERADA DO EVENTO']);
+  rows.push(['Item', '', '', '', '', '', 'Valor (R$)']);
+  rows.push(['Inscrições / Ingressos', '', '', '', '', '', tickets]);
+  rows.push(['Patrocínios', '', '', '', '', '', sponsors]);
+  rows.push(['Captação de Novos Clientes', '', '', '', '', '', clients]);
+  rows.push(['Outras Receitas', '', '', '', '', '', other]);
+  rows.push(['Receita Total Esperada', '', '', '', '', '', totalRevenue]);
+  rows.push([]);
+  rows.push(['RESUMO FINANCEIRO']);
+  rows.push(['Total Custos Fixos', '', '', '', '', '', totalFixed]);
+  rows.push(['Total Custos Variáveis', '', '', '', '', '', totalVariable]);
+  rows.push(['Total Imprevistos', '', '', '', '', '', totalImprevisto]);
+  rows.push(['Investimento Total', '', '', '', '', '', totalCost]);
+  rows.push(['Receita Total Esperada', '', '', '', '', '', totalRevenue]);
+  rows.push(['Lucro Líquido Projetado', '', '', '', '', '', profit]);
+  rows.push([]);
+  rows.push(['INDICADORES ECONÔMICOS']);
+  rows.push(['ROI (Retorno sobre Investimento)', '', '', '', '', '', document.getElementById('ind-roi').textContent]);
+  rows.push(['Break-even (Ponto de Equilíbrio)', '', '', '', '', '', document.getElementById('ind-breakeven').textContent]);
+  rows.push(['Payback (Tempo de Retorno)', '', '', '', '', '', document.getElementById('ind-payback').textContent]);
+
+  return rows.map(r => r.join('\t')).join('\n');
+}
+
+function fallbackCopyToClipboard(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  ta.style.top = '0';
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+  document.body.removeChild(ta);
+  return ok;
+}
+
+function copyDataForExcel(evt) {
+  const tsv = buildTsvExport();
+  const btn = evt.currentTarget;
+  const originalText = btn.textContent;
+
+  const showSuccess = () => {
+    btn.textContent = '✅ Copiado! Cole no Excel (Ctrl+V)';
+    setTimeout(() => { btn.textContent = originalText; }, 2500);
+  };
+  const showError = () => {
+    btn.textContent = '⚠️ Não foi possível copiar';
+    setTimeout(() => { btn.textContent = originalText; }, 2500);
+  };
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(tsv).then(showSuccess).catch(() => {
+      if (fallbackCopyToClipboard(tsv)) showSuccess(); else showError();
+    });
+  } else {
+    if (fallbackCopyToClipboard(tsv)) showSuccess(); else showError();
+  }
+}
+
+/* ============================================================
+   DASHBOARD VISUAL (gráficos SVG inline, sem dependências externas)
+   ============================================================ */
+
+const CHART_COLORS = ['#4C6EF5', '#7C5CFC', '#F06595', '#FA5252', '#FD7E14', '#F59F00', '#40C057', '#12B886', '#15AABF'];
+
+function formatCurrencyShort(value) {
+  if (Math.abs(value) >= 1000) return 'R$ ' + (value / 1000).toFixed(1).replace('.', ',') + ' mil';
+  return formatCurrency(value);
+}
+
+function polarPoint(cx, cy, r, angleDeg) {
+  const rad = (angleDeg - 90) * Math.PI / 180;
+  return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
+}
+
+function donutSlicePath(cx, cy, rOuter, rInner, startAngle, endAngle) {
+  const p1 = polarPoint(cx, cy, rOuter, startAngle);
+  const p2 = polarPoint(cx, cy, rOuter, endAngle);
+  const p3 = polarPoint(cx, cy, rInner, endAngle);
+  const p4 = polarPoint(cx, cy, rInner, startAngle);
+  const largeArc = (endAngle - startAngle) > 180 ? 1 : 0;
+  return `M ${p1.x.toFixed(2)},${p1.y.toFixed(2)} A ${rOuter},${rOuter} 0 ${largeArc} 1 ${p2.x.toFixed(2)},${p2.y.toFixed(2)} ` +
+    `L ${p3.x.toFixed(2)},${p3.y.toFixed(2)} A ${rInner},${rInner} 0 ${largeArc} 0 ${p4.x.toFixed(2)},${p4.y.toFixed(2)} Z`;
+}
+
+function buildDonutSVG(data, size) {
+  size = size || 190;
+  const total = data.reduce((s, d) => s + d.value, 0) || 1;
+  const cx = size / 2, cy = size / 2;
+  const rOuter = size / 2 - 4;
+  const rInner = rOuter * 0.58;
+  let angle = 0;
+  let paths = '';
+  data.forEach(d => {
+    const sweep = (d.value / total) * 360;
+    if (sweep > 0.0001) {
+      const clampedSweep = Math.min(sweep, 359.99);
+      const path = donutSlicePath(cx, cy, rOuter, rInner, angle, angle + clampedSweep);
+      paths += `<path d="${path}" fill="${d.color}"></path>`;
+    }
+    angle += sweep;
+  });
+  const centerLabel = `<text x="${cx}" y="${cy - 6}" text-anchor="middle" font-size="10" fill="var(--text-muted)" font-family="Inter, sans-serif">TOTAL</text>` +
+    `<text x="${cx}" y="${cy + 13}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--text-primary)" font-family="Inter, sans-serif">${xlsxEscape(formatCurrencyShort(total))}</text>`;
+  return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" style="max-width:100%;height:auto;">${paths}${centerLabel}</svg>`;
+}
+
+function buildBarSVG(data, opts) {
+  opts = opts || {};
+  const width = opts.width || 420;
+  const barHeight = opts.barHeight || 26;
+  const gap = 12;
+  const labelWidth = opts.labelWidth || 150;
+  const valueAreaWidth = 90;
+  const maxVal = Math.max.apply(null, data.map(d => d.value).concat([1]));
+  const chartWidth = width - labelWidth - valueAreaWidth;
+  const height = data.length * (barHeight + gap) + gap;
+  let bars = '';
+  data.forEach((d, i) => {
+    const y = gap + i * (barHeight + gap);
+    const w = Math.max((d.value / maxVal) * chartWidth, 2);
+    bars += `<text x="0" y="${y + barHeight / 2 + 4}" font-size="11.5" fill="var(--text-secondary)" font-family="Inter, sans-serif">${xlsxEscape(d.label)}</text>`;
+    bars += `<rect x="${labelWidth}" y="${y}" width="${w.toFixed(1)}" height="${barHeight}" rx="6" fill="${d.color}"></rect>`;
+    bars += `<text x="${labelWidth + w + 8}" y="${y + barHeight / 2 + 4}" font-size="12" font-weight="600" fill="var(--text-primary)" font-family="Inter, sans-serif">${xlsxEscape(formatCurrency(d.value))}</text>`;
+  });
+  return `<svg viewBox="0 0 ${width} ${height}" width="100%" style="max-width:${width}px">${bars}</svg>`;
+}
+
+function buildLegend(data) {
+  return '<div class="dash-legend">' + data.map(d => `
+    <div class="dash-legend-item">
+      <span class="dash-legend-swatch" style="background:${d.color}"></span>
+      <span class="dash-legend-label">${xlsxEscape(d.label)}</span>
+      <span class="dash-legend-value">${xlsxEscape(formatCurrency(d.value))}</span>
+    </div>
+  `).join('') + '</div>';
+}
+
+function renderDashboard() {
+  const items = getOrderedItems();
+
+  // Custos por categoria
+  const catTotals = [];
+  const catIndex = {};
+  items.forEach(it => {
+    const v = it.qty * it.unit;
+    if (catIndex[it.cat] === undefined) {
+      catIndex[it.cat] = catTotals.length;
+      catTotals.push({ label: it.cat, value: 0 });
+    }
+    catTotals[catIndex[it.cat]].value += v;
+  });
+  catTotals.forEach((c, i) => { c.color = CHART_COLORS[i % CHART_COLORS.length]; });
+
+  // Fixo vs Variável vs Imprevisto
+  const totalFixed = items.filter(it => it.tipo === 'Fixo').reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalVariable = items.filter(it => it.tipo === 'Variável').reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalImprevisto = items.filter(it => it.tipo === 'Imprevisto').reduce((s, it) => s + it.qty * it.unit, 0);
+  const totalCost = totalFixed + totalVariable + totalImprevisto;
+  const tipoData = [
+    { label: 'Custos Fixos', value: totalFixed, color: CHART_COLORS[0] },
+    { label: 'Custos Variáveis', value: totalVariable, color: CHART_COLORS[2] },
+    { label: 'Imprevistos', value: totalImprevisto, color: CHART_COLORS[4] }
+  ];
+
+  // Receita vs Custo vs Lucro
+  const totalRevenue = getRevenue();
+  const profit = totalRevenue - totalCost;
+  const compareData = [
+    { label: 'Receita Total', value: totalRevenue, color: CHART_COLORS[6] },
+    { label: 'Investimento Total', value: totalCost, color: CHART_COLORS[3] },
+    { label: 'Lucro Líquido', value: Math.max(profit, 0), color: CHART_COLORS[8] }
+  ];
+
+  const roi = document.getElementById('ind-roi').textContent;
+  const breakeven = document.getElementById('ind-breakeven').textContent;
+  const payback = document.getElementById('ind-payback').textContent;
+
+  const html = `
+    <div class="dash-kpi-grid">
+      <div class="dash-kpi"><div class="dash-kpi-label">Investimento Total</div><div class="dash-kpi-value">${formatCurrency(totalCost)}</div></div>
+      <div class="dash-kpi"><div class="dash-kpi-label">Receita Esperada</div><div class="dash-kpi-value">${formatCurrency(totalRevenue)}</div></div>
+      <div class="dash-kpi highlight"><div class="dash-kpi-label">Lucro Líquido</div><div class="dash-kpi-value">${formatCurrency(profit)}</div></div>
+      <div class="dash-kpi highlight"><div class="dash-kpi-label">ROI</div><div class="dash-kpi-value">${roi}</div></div>
+      <div class="dash-kpi"><div class="dash-kpi-label">Break-even</div><div class="dash-kpi-value">${breakeven}</div></div>
+      <div class="dash-kpi"><div class="dash-kpi-label">Payback</div><div class="dash-kpi-value">${payback}</div></div>
+    </div>
+
+    <div class="dash-charts-grid">
+      <div class="dash-chart-card">
+        <div class="dash-chart-title">Custos por Categoria</div>
+        <div class="dash-chart-flex">
+          ${buildDonutSVG(catTotals)}
+          ${buildLegend(catTotals)}
+        </div>
+      </div>
+      <div class="dash-chart-card">
+        <div class="dash-chart-title">Fixo × Variável × Imprevisto</div>
+        ${buildBarSVG(tipoData, { width: 380 })}
+      </div>
+      <div class="dash-chart-card full">
+        <div class="dash-chart-title">Receita × Investimento × Lucro</div>
+        ${buildBarSVG(compareData, { width: 700, labelWidth: 160 })}
+      </div>
+    </div>
+  `;
+
+  document.getElementById('dashboard-body').innerHTML = html;
+}
+
+function showDashboard() {
+  renderDashboard();
+  document.getElementById('dashboard-overlay').classList.add('open');
+}
+
+function hideDashboard() {
+  document.getElementById('dashboard-overlay').classList.remove('open');
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') hideDashboard();
+});
+
+// Initial render
+recalculate();
+</script>
+
+</div></cu-root><script type="importmap">{ "imports": {"./main.js":"./main-7a6fd17976.js","./common.js":"./common-4e0365a7b9.js","./startRecording.js":"./startRecording-86d3a2d8e4.js","./profiler.js":"./profiler-291e0a6e82.js","./rolldown-runtime.js":"./rolldown-runtime-2681143a8f.js"} }</script><script src="./polyfills-RMGRH36F.js.download" type="module" crossorigin="anonymous"></script><script src="./main-7a6fd17976.js.download" type="module" crossorigin="anonymous"></script><div class="design-ui-credit" aria-hidden="true" style="">💜 by ClickUp Brain</div></body></html>
